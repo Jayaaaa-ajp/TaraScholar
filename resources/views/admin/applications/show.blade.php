@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Review Application')
+@section('title', 'Review Dashboard')
 
 @section('content')
     <div style="margin-bottom: 2rem;">
